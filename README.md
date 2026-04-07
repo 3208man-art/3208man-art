@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm kousuke yagi
 
-<!--
-**3208man-art/3208man-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web制作・アプリ開発を学習中  
+Firebaseを使ったアプリ開発に取り組んでいます
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 制作アプリ
+
+### 📝 ToDo App
+
+Firebaseを使ったタスク管理アプリです  
+リアルタイム同期・オフライン対応を実装
+
+🔗 https://3208man-art.github.io/todo-app/
+
+![demo](https://github.com/3208man-art/todo-app/blob/main/demo.gif?raw=true)
+
+---
+
+## 🛠 スキル
+
+- HTML / CSS / JavaScript
+- Firebase Authentication
+- Cloud Firestore
+- Git / GitHub
+
+---
+
+## 🎯 学習中
+
+- UI/UX改善
+- Web制作
+- マーケティング
+
+---
+
+## 💬 ひとこと
+
+一つ一つ丁寧に作りながらスキルを積み上げています
